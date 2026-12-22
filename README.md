@@ -7,7 +7,7 @@ a minimal habit tracker / planner with productivity based design and a reward sy
 [read more](https://xaocaf.github.io/dodo.html) &nbsp; [try out](https://do2-web.vercel.app)
 
 **kevu**<br>
-a password manager in two versions that share one encrypted file format.<br>
+an encrypted password manager for desktop and web, with optional end-to-end encrypted sync.<br>
 [read more](https://xaocaf.github.io/kevu.html) &nbsp; [try out](https://kevu.vercel.app) &nbsp; [source](https://github.com/xaocaf/kevu)
 
 **hold**<br>
