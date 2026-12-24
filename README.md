@@ -16,7 +16,7 @@ secure folder encryption for the desktop. pick or drop a folder, enter a passwor
 
 **mono**<br>
 a black and white photo editor for phone and desktop. your photos never leave your device.<br>
-[read more](https://xaocaf.github.io/mono.html) &nbsp; [try out](https://monoprint.pages.dev) &nbsp; [source](https://github.com/xaocaf/mono)
+[try out](https://monoprint.pages.dev) &nbsp; [source](https://github.com/xaocaf/mono)
 
 <br>
 
