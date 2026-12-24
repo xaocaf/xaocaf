@@ -18,6 +18,10 @@ secure folder encryption for the desktop. pick or drop a folder, enter a passwor
 a black and white photo editor for phone and desktop. your photos never leave your device.<br>
 [try out](https://monoprint.pages.dev) &nbsp; [source](https://github.com/xaocaf/mono)
 
+**cuts**<br>
+desktop editor for black and white reels. pick or drop a folder of clips.<br>
+[read more](https://xaocaf.github.io/cuts.html) &nbsp; [source](https://github.com/xaocaf/cuts)
+
 <br>
 
 Most of what I build starts as something I was missing myself.
